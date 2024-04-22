@@ -1,7 +1,3 @@
-Certainly! Here's a starting point for the Phoenix-UX wiki homepage:
-
----
-
 # Welcome to the Phoenix-UX Wiki!
 
 Phoenix-UX is a comprehensive library of reusable components designed to enhance the user experience of web applications. Powered by GSAP (GreenSock Animation Platform), our components offer seamless integration with popular frameworks like Next.js, enabling developers to create stunning and interactive UI animations with ease.
@@ -35,7 +31,3 @@ Phoenix-UX is a comprehensive library of reusable components designed to enhance
 
 - [About Phoenix-UX](about.md): Learn more about the Phoenix-UX project, its goals, and the team behind it.
 - [License](license.md): View the license terms under which Phoenix-UX is distributed.
-
----
-
-Feel free to customize and expand upon this template to suit your project's specific needs and documentation requirements!
